@@ -4,9 +4,11 @@
 * 把 DatabaseName 替换为实际的数据库名；
 
 使用时添加可执行权限：
-chmod u+x Mysql_backup.sh 
+> chmod u+x Mysql_backup.sh 
+
 或
-chmod u+x Web_backup.sh
+
+> chmod u+x Web_backup.sh
 
 此脚本利用mysqldump命令，mysqldump命令是mysql数据库中备份工具，用于将MySQL服务器中的数据库以标准的sql语言的方式导出，并保存到文件中。
 
